@@ -1,7 +1,13 @@
 ## Specifications
 
-## Software
 * [LoraWan Specification 1.0](https://www.lora-alliance.org/portals/0/specs/LoRaWAN%20Specification%201R0.pdf)
+
+## Hosted / SAAS backend
+
+* [The Tings Netowrk](https://www.thethingsnetwork.org/)
+* [Lorio](https://www.loriot.io/) `Swiss Made`
+
+## Free Software (Linux)
 ### Gateway
 
 * [Official packet forwarder](https://github.com/Lora-net/packet_forwarder)
@@ -12,4 +18,9 @@
 * [The Things Network](https://www.thethingsnetwork.org/wiki/Backend/Home)
 * [LoRaWAN Server by gotthard](https://gotthardp.github.io/lorawan-server/) `erlang`
 * [LoraServer.io](https://www.loraserver.io/) `go`
+
+## Libraries for end devices
+
+*[LMIC LoraWAN in C by IBM Zurich](https://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html)
+
 
