@@ -5,7 +5,7 @@
 ## Hosted / SAAS backend
 
 * [The Tings Netowrk](https://www.thethingsnetwork.org/)
-* [Lorio](https://www.loriot.io/) `Swiss Made`
+* [Loriot](https://www.loriot.io/) `Swiss Made`
 
 ## Free Software (Linux)
 ### Gateway
