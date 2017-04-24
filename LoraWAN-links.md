@@ -5,7 +5,7 @@
 ### Gateway
 
 * [Official packet forwarder](https://github.com/Lora-net/packet_forwarder)
-* [Official gateway driver](https://github.com/Lora-net/lora_gateway]
+* [Official gateway driver](https://github.com/Lora-net/lora_gateway)
 
 ### Network server
 
