@@ -4,7 +4,7 @@
 
 ## Hosted / SAAS backend
 
-* [The Tings Netowrk](https://www.thethingsnetwork.org/)
+* [The Tings Network](https://www.thethingsnetwork.org/)
 * [Loriot](https://www.loriot.io/) `Swiss Made`
 * [Simfony Mobile](http://simfonymobile.com/simfony-lora-wan)
 
