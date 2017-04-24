@@ -21,6 +21,6 @@
 
 ## Libraries for end devices
 
-*[LMIC LoraWAN in C by IBM Zurich](https://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html)
+* [LMIC LoraWAN in C by IBM Zurich](https://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html)
 
 
