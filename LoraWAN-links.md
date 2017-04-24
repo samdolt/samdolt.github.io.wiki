@@ -23,6 +23,7 @@
 
 ## Libraries for end devices
 
+* [Official LoraMac-node](https://github.com/Lora-net/LoRaMac-node)
 * [LMIC LoraWAN in C by IBM Zurich](https://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html)
 
 
