@@ -27,4 +27,11 @@
 * [Official LoraMac-node](https://github.com/Lora-net/LoRaMac-node)
 * [LMIC LoraWAN in C by IBM Zurich](https://www.research.ibm.com/labs/zurich/ics/lrsc/lmic.html)
 
+# Notes
+
+## Loraserver by gotthard
+
+- Single app application -> Good for small network
+- Can only accept connexion via lora packet_forwarder: unsafe [issues](https://github.com/gotthardp/lorawan-server/issues/63)
+
 
