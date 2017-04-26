@@ -29,9 +29,20 @@
 
 # Notes
 
+We need to have a network latency lower than 1s.
+
 ## Loraserver by gotthard
 
 - Single app application -> Good for small network
-- Can only accept connexion via lora packet_forwarder: unsafe [issues](https://github.com/gotthardp/lorawan-server/issues/63)
+- Can only accept connexion via lora packet_forwarder: unsafe [issues](https://github.com/gotthardp/lorawan-server/issues/63) -> we need to use a VPN
+
+## Loraserver.io
+
+- Use MQTT to forward message from gateway to server -> No need to VPN
+
+## Todo
+
+- Compare perf/latency between mqtt/ssl over ethernet and udp + vpn
+
 
 
